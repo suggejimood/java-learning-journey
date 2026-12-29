@@ -21,5 +21,15 @@
     <module>04-oop</module>
     <module>05-interfaces-enums</module>
     <module>06-records-sealed</module>
+    <module>07-exceptions</module>
+    <module>08-generics</module>
+    <module>09-collections</module>
+    <module>10-lambdas-streams</module>
+    <module>11-concurrency</module>
+    <module>12-io-nio</module>
+    <module>13-testing</module>
+    <module>14-modules</module>
+    <module>15-localization</module>
+    <module>16-http-jdbc</module>
   </modules>
 </project>
