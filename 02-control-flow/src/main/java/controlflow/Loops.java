@@ -70,6 +70,7 @@ public class Loops {
 
     public static boolean contains(int[][] grid, int target) {
         boolean found = false;
+        
         search:
         for (int[] row : grid) {
             for (int value : row) {
@@ -79,7 +80,7 @@ public class Loops {
                 }
             }
         }
-        
+
         return found;
     }
 }
