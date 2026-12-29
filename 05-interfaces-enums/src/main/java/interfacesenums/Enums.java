@@ -41,9 +41,11 @@ public class Enums {
 
     public static Map<OrderStatus, Integer> countByStatus(OrderStatus[] list) {
         Map<OrderStatus, Integer> counts = new EnumMap<>(OrderStatus.class);
+        
         for (OrderStatus status : list) {
             counts.put(status, counts.getOrDefault(status, 0) + 1);
         }
+
         return counts;
     }
 }
