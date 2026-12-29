@@ -20,5 +20,6 @@
     <module>03-strings-dates</module>
     <module>04-oop</module>
     <module>05-interfaces-enums</module>
+    <module>06-records-sealed</module>
   </modules>
 </project>
