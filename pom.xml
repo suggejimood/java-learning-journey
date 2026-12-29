@@ -17,5 +17,6 @@
   <modules>
     <module>01-basics</module>
     <module>02-control-flow</module>
+    <module>03-strings-dates</module>
   </modules>
 </project>
